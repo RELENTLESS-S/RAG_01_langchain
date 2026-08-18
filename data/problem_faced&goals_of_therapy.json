@@ -1,0 +1,66 @@
+[
+    {
+        "title": "Panic attacks & Anxiety-Unhelpful/ Unworkable behaviours",
+        "Content": " Avoiding groups, Avoiding public transport, Avoiding social events, Avoiding exercise, Avoiding situations where I am in the spotlight or far from home. Avoiding Continuously asking for reassurance, Avoiding looking things up on the internet, Avoiding visiting the GP, Avoiding worrying that I will faint or collapse,  Avoiding Worrying about my health.",
+        "tags": ["cbt", "problem-signs", "panic attack", "Anxiety"]
+    },
+    
+    {
+        "title": "Panic attacks & Anxiety-What I Don’t Know or Understand",
+        "Content": "what user might be feeling: Why panic attacks are happening, Why I can’t stop them, Why I feel physically weak and unwell, What I need to do to prevent them from happening.",
+        "tags": ["cbt", "problem-signs", "panic attack", "Anxiety"]
+    },
+    {
+        "title": "Manage-Panic attacks & Anxiety & re-engage in travel, exercise, work",
+        "Content": "Take a 30 minute walk from home each day. go to the Gym for 30 minutes twice weekly. increase the number of stops on my tube journey from 1-4 within a four-week period.  Sit in a busy coffee shop on my own for 30 minutes.  take over the family shopping on Saturdays and stand in busy shopping queues.",
+        "tags": ["cbt", "managing panic attacks", "panic attack", "Anxiety"]
+    },
+   {
+        "title": "Panic attacks & Anxiety-New Skills and Learning",
+        "Content": "conclusion:To understand why my anxiety attacks happen when I am on my own or away from home. To learn techniques to handle negative thoughts when I am anxious. To learn how to ground myself when I feel physically weak or faint",
+        "tags": ["cbt",""]
+    },
+
+    {
+        "title": "Low personal confidence",
+        "Content": "Submissive and passive behaviour with work colleagues, friends and my partner at home. Working excessive hours. Sacrificing my own needs to please other people. Constantly comparing my achievements with other people’s situations. Criticising myself, procrastinating.",
+        "tags": ["cbt","problem-signs","low confidence"]
+    },
+    {
+        "title": "Low personal confidence-Unhelpful/ Unworkable behaviours",
+        "Content": "what user might be feeling: Why I try to please or prove myself to others, Not knowing how to be assertive, Not knowing how to communicate my own needs without disappointing other people",
+        "tags": ["cbt","problem-signs","low confidence"]
+    },
+    {
+        "title": " Improve resilience and assertiveness when dealing with difficult situations.",
+        "Content": "How to improve resilience & assertiveness: make eye-contact when talking in meetings. To make eye-contact when talking in meetings. To take the initiative to say hello to unfamiliar work colleagues each morning.organise a feedback meeting with my boss every two weeks.ask my partner to help with two hours of housework per week. organise shared childcare to allow me to go to the gym and socialise once per week",
+        "tags": ["cbt","improve resilience","assertiveness when dealing"]
+    },
+    {
+        "title": " skills & learnings to Improve resilience and assertiveness when dealing with difficult situations.",
+        "Content": "understand why I feel so inadequate. learn how to replace self-critical thoughts with a balanced and respectful perspective. To develop assertive communication skills. To learn negotiating skills for resolving disagreements and conflict",
+        "tags": ["cbt","improve resilience","assertiveness when dealing"]
+    },
+
+    {
+        "title": "Depressed mood",
+        "Content": "Identifying someone's depressed: Avoiding and withdrawing from activities. Disengaging from family and friends.  Negatively comparing myself with other people.  Continuously criticising myself for my past decisions.  Thinking about the things that have gone wrong in my life.",
+        "tags": ["cbt","problem-signs","Depressed"]
+    },
+    {
+        "title": "Depressed mood-Unhelpful/ Unworkable behaviours",
+        "Content": "what user might be feeling: Not knowing why I feel so low and upset. Not knowing what to do to lift my mood. Not understanding what causes the depression or why I feel this way.",
+        "tags": ["cbt","problem-signs","Depressed"]
+    },
+    {
+        "title": " re-engage in meaningful family relationships at home and at work",
+        "Content": "what user must try doing: contact named family members or friends by email, phone twice weekly. To organise lunch with a friend on Wednesdays. walk the dog three evenings after work with the kids. Book cinema tickets or organise an evening out with partner. Commit to an exercise class once weekly. Plan the menu for the week with partner.",
+        "tags": ["family relationships","cbt","re-engaging at home & work"]
+    },
+    {
+        "title": " skills & Learnings by re-engaging in meaningful family relationships ",
+        "Content": "To understand why I feel this way. learn how to challenge or let go of negative thoughts. To replace worry with new problem-solving skills.understand negative feelings are triggered and maintained.",
+        "tags": ["family relationships","cbt","re-engaging at home & work"]
+    }
+
+]

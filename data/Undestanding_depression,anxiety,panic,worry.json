@@ -1,0 +1,78 @@
+[
+    {
+        "title":"Undestanding Depresssion",
+        "content":"Depression is a distressing experience. Depression creates a self-reinforcing vicious cycle where physical symptoms, negative thinking, and behavioral withdrawal continuously worsen each other. Our thoughts can be very negative when we’re depressed.",
+        "tags":["about Depression","Depression"]
+    },
+    {
+        "title":"Effects of depression",
+        "content":"we can be unkind and critical of ourselves. might overgeneralise or catastrophize, jump to conclusions, think that we know what other people are thinking (mind reading).find it very difficult to see anything positive in our situation, only the bad. think that our feelings are indeed facts. feel quite hopeless about the future. may withdraw from work or social activities.we may have difficulties sleeping, or eating well. We may feel guilty if we are irritable or grumpy towards our friends and family or if we overeat.",
+        "tags":["Depression","Symptoms of depression"]
+    },
+    {
+        "title":"causes of depression",
+        "content":" main causes for low mood can be linked to genetics, biology, early difficult experiences in life, ongoing stress or life events. combination of low serotonin (a chemical within the brain), inactivity and unhelpful thoughts all lead to depression.",
+        "tags":["","Depression"]
+    },
+    {
+        "title":"what is depression/ low mood",
+        "content":"Headaches, sad, guilty, numb, Tearful, irritability, lack of confiidence, self loathing, insomnia, oveareating/Non appetite, poor memory, thoughts that you would be better off dead or harming yourself, feeling isolated, leathargy, pessimism, poor concentration, poor libido",
+        "tags":["Depression","Low mood"]
+    },
+    {
+        "title":"Undestanding Anxiety",
+        "content":"Anxiety is a range of normal though unpleasant emotions. We can feel worried, nervous, uneasy, or we can feel extreme fear, panic or terror. Appropriate levels of anxiety are actually a helpful survival mechanism.It is designed to alert us to a situation that we need to respond to, if we do not respond there are usually negative consequences, we could be in danger or under threat.",
+        "tags":["anxiety"]
+    }, 
+    {
+        "title":"Biology of anxiety",
+        "content":"anxiety is called ‘the fight or flight response’. comes from the time our prehistoric ancestors when we relied heavily on our ability to fight or run away to survive (when confronted with a dangerous animal for example). The fight or flight response is triggered when we perceive danger and the body prepares by releasing a chemical called adrenaline.",
+        "tags":["Biology of anxiety","Anxiety"]
+    },
+    {
+        "title":"Physical symptoms of anxiety",
+        "content":"Dizziness, breathlessness, tightness in chest: Breathing gets quicker, so more oxygen can reach muscles. Heart pounding, palpitations:  Heart beats faster, blood pressure up to  pump blood to the muscles. Visual disturbance: Vision sharpens. Muscle tension, wobbly legs, shaky:Muscles ready for action. Sweating more: To maintain effective body temperature. Tingling or numbness, pins and needles: Calcium discharged. Feeling sick, dry mouth, butterflies in stomach, feelings of choking:Blood is diverted to major muscles so digestive and saliva production is reduced. Unable to concentrate:As mind focuses on threat – alert to danger, filters out other non-threat factors. Feeling like you need to go to the toilet:Sphincter muscles tighten – close the opening of our bladder and bowels.",
+        "tags":["Anxiety"]
+    },
+    {
+        "title":"What is anxiety",
+        "content":"Easily distracted, Insomnia, Sense of dread, short of Breath, Irritability, Impatience, Headache, Restlessness, Excessive thirst, Muscle Aches, Lethargy, Stomach ache, Dry mouth, Poor concentration, Sweating, Feeling 'on edge',",
+        "tags":["anxiety"]
+    },
+    {
+        "title":"What is panic?",
+        "content":"Panic attacks are an extreme form of anxiety. It is not harmful but it is incredibly unpleasant, usually as they are unexpected. Panic attack can be even more frightening if you have a long-term health condition such as asthma or OPD.",
+        "tags":["panic"]
+    },
+    {
+        "title":"Symptoms of panic",
+        "content":"Dizziness, breathlessness, Heart pounding, palpitations, tightness in chest, Visual disturbance, Wobbly legs, Tingling or numbness, Feeling sick, dry mouth, butterflies in stomach, Unable to concentrate, Feeling like you need to go to the toilet, Shortness of breath, trembling",
+        "tags":["panic","Symptoms of panic"]
+    },
+    {
+        "title":"Effects of panic",
+        "content":"Thoughts: Something awful is going to happen, I will not be able to cope, What if I don’t do it right, What will people think of me, I need to escape. Emotions: Anxious, Scared, Nervous, Irritable, Depressed. Behaviour: Avoiding situations, Needing to escape,  Carrying medicine, bottled water, Not wanting to sleep,Drinking more alcohol.",
+        "tags":["panic","Effects of panic"]
+    },
+    {
+        "title":"what is worry",
+        "content":"We all experience worry from time to time. This can sometimes be helpful for us as it can help us to get a job done, for example, worrying about an interview can help us to prepare for the interview (this is referred to as productive worry).However, sometimes our worry can “take over” and stop us from getting things done (this is referred to as unproductive worry). We may also notice that our worries “jump around” and so we worry about lots of things, including minor concerns. This may mean that we rarely solve our worries but keep moving onto our next worry. It is quite exhausting.",
+        "tags":["worry"]
+    },
+    {
+        "title":"Reasons of worry",
+        "content":"Uncertain – Nothing in life is certain. So if we search for something that is certain we will have to keep searching or accept that we will not find it. Unpredictable – We do not know what will happen in the future. Worrying about this can stop us from enjoying the present. Uncontrollable – We cannot always control the situation and the people around us. Worrying about this can also stop us from experiencing the present.",
+        "tags":["Worry","reasons of worry"]
+    },
+    {
+        "title":"Cognitive Behavioural Therapy (CBT)",
+        "content":"It can help people look at the different situations that they find themselves in, and to understand their thoughts, physical sensations and behaviours. The idea is that our thoughts, physical symptoms and behaviour can all influence one another and therefore contribute in maintaining unhelpful moods such as low mood and anxiety. CBT emphasises that it is not necessarily the situation that causes the emotional distress that an individual experiences, but rather it is the individual’s interpretation or view of that situation that leads to this. CBT works by learning how to challenge negative thoughts and learning how to change unhelpful behaviours.",
+        "tags":["CBT"]
+    },
+    {
+        "title":"Negative Automatic Thoughts (NATs)",
+        "content":"Feeling low or anxious, it is common to have Negative Automatic Thoughts (NATs). These are unhelpful thoughts that pop into our minds without any effort. NATs are often about overestimating threat and underestimating an individual’s ability to cope, which can maintain anxiety. Sometimes people find coping mechanisms which help them deal with the situation. This may involve avoiding the situation, or doing something differently to help control their anxiety. Although this may lower their anxiety in the short term, it can actually maintain and reinforce it in the long term. Breaking this vicious cycle may cause an increase in anxiety to begin with but ultimately help reduce it.",
+        "tags":["NATs"]
+    }
+    
+]

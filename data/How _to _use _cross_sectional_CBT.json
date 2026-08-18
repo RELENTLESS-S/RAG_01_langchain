@@ -1,0 +1,32 @@
+[
+    {
+        "title":"The trigger",
+        "Content":"it could be a difficult situation or event, somrthing someone says or does, an internal feeling like pain or discomfort or an old memory or image. In CBT, we work on basis not trigger, but thr way we think and react to the trigger that causes distress. ",
+        "tags":["cbt","Trigger"]
+    },
+    {
+        "title":"The thoughts",
+        "Content":"Try identifying any negative, unrealistic, unwanted thoughts in response to the trigger. eg- 'I can't cope with this', 'I will look stupid', 'i am not good enough'. ",
+        "tags":["cbt", "thoughts"]
+    },
+    {
+        "title":"Feelings",
+        "Content":"It's our emotional response to our thoughts and can include depression, anxiety, anger, jealousy, resentment, hurt, guilt or shame",
+        "tags":["cbt","Feelings"]
+    },
+    {
+        "title":"Behaviour", 
+        "Content":"It involves anything we do or avoid doing. we can distinguish between external & internal behaviour. external are easily identifiable and include visible & observable behavior such as  body language, withdrawing, avoiding, procrastinating, arguing, reassurance seeking and checking. Internal behaviour includes things we do in our mind such as overanalysing, worrying and ruminating.",
+        "tags":["Behaviour","cbt"]
+    },
+    {
+        "title":"Physical Sensations",
+        "Content":"unpleasant or uncomfortable feelings in the body. Can include tension, fatigue, physical irritability, shaking, feeling nausious or pain. Body sensations can arise from distressing thoughts and feelings as well as causing negative thoughts, unhelpful behaviours and distressing emotional feelings in turn.",
+        "tags":["Physical sensation","cbt"]
+    },
+    {
+        "title":"CBT benifits",
+        "Content":"This simple model demonstrates how thoughts and behaviours are hard-wired to emotional and physiological feelings. The key point in this model, is that whilst our thoughts, behaviours, feelings and sensations are all inter-connected, negative or self-defeating cycles can be interrupted and changed by altering our thinking and behavioural patterns. Neuro-Imaging studies have demonstrated that changing thinking and behavioural patterns leads to structural and architectural changes in the brain itself. The CBT model therefore illustrates how thoughts, behaviours, feelings and physical symptoms are all deeply intertwined.",
+        "tags":["Cbt benifits","cbt"]
+    }
+]
